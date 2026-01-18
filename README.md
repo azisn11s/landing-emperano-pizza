@@ -68,3 +68,43 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Deployment to GitHub Pages
+
+This project is configured for deployment to GitHub Pages. Follow these steps:
+
+### Manual Deployment
+
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+
+2. Deploy to GitHub Pages:
+   ```bash
+   npm run deploy
+   ```
+
+### Automatic Deployment with GitHub Actions
+
+1. Push your changes to the `main` branch
+2. The GitHub Action workflow will automatically build and deploy your site to GitHub Pages
+3. You can find the workflow configuration in `.github/workflows/deploy.yml`
+
+### Configuration Notes
+
+- The project uses `HashRouter` for client-side routing compatibility with GitHub Pages
+- The `homepage` field in `package.json` is set to `"."` for relative path compatibility
+- The `<base>` tag in `public/index.html` ensures proper asset loading
+
+### Customizing for Your Repository
+
+To deploy this to your own GitHub Pages:
+
+1. Fork or clone this repository
+2. Update the `homepage` field in `package.json` to match your repository name:
+   ```json
+   "homepage": "https://yourusername.github.io/your-repository-name"
+   ```
+3. Enable GitHub Pages in your repository settings (under Settings > Pages)
+4. Select the `gh-pages` branch as the source

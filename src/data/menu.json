@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita 🇮🇹",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Homemade Tomato Sauce, Mozzarella, Fresh Basil, Parmesan, Olive Oil.",
+    "category": "vegetarian",
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Beef Pepperoni",
+    "price": 48000,
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Beef Pepperoni, Corn, Parmesan, Black Pepper, Oregano, Olive Oil.",
+    "category": "meat",
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Meat Mania 💋",
+    "price": 49000,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Smoked Beef, Sausage, Pineapple, Paprika, Parmesan, Fresh Onion.",
+    "category": "meat",
+    "popular": true
+  },
+  {
+    "id": 4,
+    "name": "Four Cheese",
+    "price": 47000,
+    "image": "https://images.unsplash.com/photo-1574071318583-43f9bbca35ad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Mozzarella, Cheese Sliced, Cheddar, Parmesan, Black Olives.",
+    "category": "vegetarian",
+    "popular": true
+  },
+  {
+    "id": 5,
+    "name": "Chicken Lovers",
+    "price": 52000,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Grilled Chicken, Smoked Bacon, Corn, Mozzarella, BBQ Sauce.",
+    "category": "chicken",
+    "popular": false
+  },
+  {
+    "id": 6,
+    "name": "Vegetable Supreme",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Fresh Mushrooms, Bell Peppers, Onions, Olives, Tomatoes, Spinach.",
+    "category": "vegetarian",
+    "popular": false
+  },
+  {
+    "id": 7,
+    "name": "Tuna Melt",
+    "price": 50000,
+    "image": "https://images.unsplash.com/photo-1601924582970-9238bcb49d89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Tuna, Sweet Corn, Mozzarella, Mayonnaise Base, Herbs.",
+    "category": "seafood",
+    "popular": false
+  },
+  {
+    "id": 8,
+    "name": "Hawaiian",
+    "price": 46000,
+    "image": "https://images.unsplash.com/photo-1590301079516-8d882e5de2ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Ham, Pineapple, Mozzarella, Tomato Sauce.",
+    "category": "meat",
+    "popular": false
+  },
+  {
+    "id": 9,
+    "name": "Pepperoni Feast",
+    "price": 48000,
+    "image": "https://images.unsplash.com/photo-1593504049359-74330189a345?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Double Pepperoni, Mozzarella, Tomato Sauce, Oregano.",
+    "category": "meat",
+    "popular": false
+  },
+  {
+    "id": 10,
+    "name": "BBQ Chicken",
+    "price": 50000,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Grilled Chicken, BBQ Sauce, Red Onion, Mozzarella, Coriander.",
+    "category": "chicken",
+    "popular": false
+  },
+  {
+    "id": 11,
+    "name": "Veggie Delight",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Bell Peppers, Mushrooms, Onions, Olives, Tomatoes, Spinach, Mozzarella.",
+    "category": "vegetarian",
+    "popular": false
+  },
+  {
+    "id": 12,
+    "name": "Supreme Pizza",
+    "price": 55000,
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Pepperoni, Sausage, Ham, Green Peppers, Onions, Mushrooms, Black Olives.",
+    "category": "meat",
+    "popular": false
+  },
+  {
+    "id": 13,
+    "name": "Truffle Mushroom",
+    "price": 52000,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Wild Mushrooms, Truffle Oil, Mozzarella, Arugula, Parmesan.",
+    "category": "vegetarian",
+    "popular": false
+  },
+  {
+    "id": 14,
+    "name": "Seafood Special",
+    "price": 58000,
+    "image": "https://images.unsplash.com/photo-1601924582970-9238bcb49d89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Shrimp, Squid, Crab, Mozzarella, Garlic, White Sauce.",
+    "category": "seafood",
+    "popular": false
+  },
+  {
+    "id": 15,
+    "name": "Caesar Salad",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Crisp Romaine Lettuce, Croutons, Parmesan Cheese, Caesar Dressing.",
+    "category": "vegetarian",
+    "popular": false
+  },
+  {
+    "id": 16,
+    "name": "Garlic Bread",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Freshly baked bread with garlic butter and herbs.",
+    "category": "vegetarian",
+    "popular": false
+  },
+  {
+    "id": 17,
+    "name": "Coca-Cola",
+    "price": 15000,
+    "image": "https://images.unsplash.com/photo-1598522325074-028e6d9e3aee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Refreshing Coca-Cola in a chilled glass.",
+    "category": "drink",
+    "popular": false
+  },
+  {
+    "id": 18,
+    "name": "Iced Tea",
+    "price": 18000,
+    "image": "https://images.unsplash.com/photo-1594041680534-e8c8c6c96f8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    "description": "Freshly brewed iced tea with lemon slice.",
+    "category": "drink",
+    "popular": false
+  }
+]
