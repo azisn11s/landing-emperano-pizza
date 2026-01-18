@@ -11,7 +11,7 @@ const Footer = () => {
             Pelopor street-food pizza di Indonesia. Menghadirkan rasa autentik Italia dengan kearifan lokal yang ramah di kantong rakyat.
           </p>
           <div className="flex space-x-4">
-            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="#">
+            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="https://instagram.com/emperano.pizza" target="_blank" rel="noopener noreferrer">
               <div className="w-5 h-5">
                 <ImageWithPlaceholder
                   alt="Instagram"
@@ -20,7 +20,7 @@ const Footer = () => {
                 />
               </div>
             </a>
-            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="#">
+            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="https://facebook.com/emperano.pizza" target="_blank" rel="noopener noreferrer">
               <div className="w-5 h-5">
                 <ImageWithPlaceholder
                   alt="Facebook"
@@ -29,7 +29,7 @@ const Footer = () => {
                 />
               </div>
             </a>
-            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="#">
+            <a className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-accent transition" href="https://twitter.com/emperano.pizza" target="_blank" rel="noopener noreferrer">
               <div className="w-5 h-5">
                 <ImageWithPlaceholder
                   alt="Twitter"
@@ -43,10 +43,10 @@ const Footer = () => {
         <div>
           <h4 className="font-bold mb-6 text-accent uppercase tracking-widest">Quick Links</h4>
           <ul className="space-y-4 text-zinc-400">
-            <li><a className="hover:text-white transition" href="#">Menu Lengkap</a></li>
-            <li><a className="hover:text-white transition" href="#">Lokasi Stall</a></li>
-            <li><a className="hover:text-white transition" href="#">Tentang Kami</a></li>
-            <li><a className="hover:text-white transition" href="#">Hubungi Kami</a></li>
+            <li><a className="hover:text-white transition" href="/#/menu">Menu Lengkap</a></li>
+            <li><a className="hover:text-white transition" href="/#/locations">Lokasi Stall</a></li>
+            <li><a className="hover:text-white transition" href="/#/about">Tentang Kami</a></li>
+            <li><a className="hover:text-white transition" href="mailto:hello@emperano.com">Hubungi Kami</a></li>
           </ul>
         </div>
         <div>
