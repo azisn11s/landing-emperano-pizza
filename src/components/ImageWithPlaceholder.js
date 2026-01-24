@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef } from 'react';
 
 const ImageWithPlaceholder = ({ src, alt, className, loading = "lazy" }) => {
   const [imgSrc, setImgSrc] = useState(src);
